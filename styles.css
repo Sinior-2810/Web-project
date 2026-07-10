@@ -1,0 +1,560 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Vazirmatn", sans-serif;
+    background: #f4f7f8;
+    color: #333;
+    line-height: 1.8;
+}
+
+
+header {
+    background: linear-gradient(135deg,#00695c,#00897b);
+    color:white;
+    padding:30px 20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+.header-content {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:30px;
+}
+
+.header-content img {
+    width:150px;
+    height:150px;
+    object-fit:contain;
+    filter:drop-shadow(0 5px 10px rgba(0,0,0,0.3));
+}
+
+.header-content h1 {
+    font-size:38px;
+    font-weight:700;
+}
+
+.header-content p {
+    font-size:18px;
+    opacity:0.9;
+}
+
+
+nav {
+    background:#263238;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul {
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav li {
+    position:relative;
+}
+
+nav a {
+    display:block;
+    padding:15px 25px;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a::after {
+    content:"";
+    position:absolute;
+    bottom:5px;
+    right:50%;
+    width:0;
+    height:3px;
+    background:#80cbc4;
+    transition:.3s;
+}
+
+nav a:hover {
+    color:#80cbc4;
+}
+
+nav a:hover::after {
+    width:60%;
+    right:20%;
+}
+
+
+nav a.active {
+    color:#80cbc4;
+}
+
+nav a.active::after {
+    width:60%;
+    right:20%;
+}
+
+
+.hero {
+    height:420px;
+    background-size:cover;
+    background-position:center;
+    background-image:url("images/university1.jpg");
+    animation:slider 15s infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content {
+    background:rgba(0,0,0,.45);
+    backdrop-filter:blur(5px);
+    padding:40px;
+    border-radius:20px;
+    color:white;
+}
+
+.hero h2 {
+    font-size:50px;
+}
+
+.hero p {
+    font-size:22px;
+    margin-top:10px;
+}
+
+.hero button {
+    margin-top:25px;
+    padding:14px 40px;
+    border:none;
+    border-radius:30px;
+    background:#80cbc4;
+    color:#004d40;
+    font-size:17px;
+    font-family: "Vazirmatn", sans-serif;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover {
+    transform:scale(1.1);
+    background:white;
+}
+
+
+@keyframes slider {
+    0% {
+        background-image:url("images/university1.jpg");
+    }
+    33% {
+        background-image:url("images/university2.jpg");
+    }
+    66% {
+        background-image:url("images/university3.jpg");
+    }
+    100% {
+        background-image:url("images/university1.jpg");
+    }
+}
+
+
+main {
+    padding:40px;
+}
+
+.welcome {
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    margin-bottom:40px;
+}
+
+.welcome h2 {
+    color:#00695c;
+    margin-bottom:15px;
+}
+
+
+.statistics {
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-bottom:50px;
+}
+
+.stat-box {
+    width:220px;
+    padding:30px;
+    text-align:center;
+    color:white;
+    background:linear-gradient(135deg,#00695c,#26a69a);
+    border-radius:20px;
+    transition:.4s;
+}
+
+.stat-box:hover {
+    transform:translateY(-10px) scale(1.05);
+}
+
+.stat-box h2 {
+    font-size:40px;
+}
+
+
+.cards {
+    display:flex;
+    gap:30px;
+    margin-bottom:50px;
+}
+
+.card {
+    background:white;
+    flex:1;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card::before {
+    content:"";
+    position:absolute;
+    top:0;
+    right:0;
+    width:100%;
+    height:5px;
+    background:#00897b;
+}
+
+.card:hover {
+    transform:translateY(-12px);
+    box-shadow:0 20px 35px rgba(0,0,0,.15);
+}
+
+.card h3 {
+    color:#00695c;
+    margin-bottom:15px;
+}
+
+
+.quick-services {
+    margin-top:60px;
+}
+
+.quick-services h2 {
+    text-align:center;
+    color:#00695c;
+    margin-bottom:30px;
+}
+
+.service-container {
+    display:flex;
+    gap:30px;
+}
+
+.service-box {
+    flex:1;
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+    border-top:5px solid #00897b;
+}
+
+.service-box:hover {
+    transform:translateY(-12px);
+    box-shadow:0 20px 35px rgba(0,0,0,.15);
+}
+
+.service-box h3 {
+    color:#00695c;
+    margin-bottom:15px;
+}
+
+
+.why-us {
+    margin-top:50px;
+    padding:40px;
+    background:linear-gradient(135deg,#00695c,#009688);
+    color:white;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.why-us h2 {
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.why-us p {
+    font-size:18px;
+    line-height:2.2;
+}
+
+
+.latest-news {
+    margin-top:50px;
+}
+
+.news-container {
+    display:flex;
+    gap:30px;
+}
+
+.news-card {
+    background:white;
+    flex:1;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.news-card:hover {
+    transform:translateY(-10px);
+}
+
+.news-card h3 {
+    color:#00695c;
+}
+
+
+.gallery {
+    margin-top:60px;
+}
+
+.gallery h2 {
+    margin-bottom:25px;
+}
+
+.gallery-container {
+    display:flex;
+    gap:25px;
+}
+
+.gallery-container img {
+    width:33%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.5s;
+}
+
+.gallery-container img:hover {
+    transform:scale(1.05);
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+
+footer {
+    background:#263238;
+    color:white;
+    margin-top:60px;
+}
+
+.footer-container {
+    display:flex;
+    justify-content:space-around;
+    gap:30px;
+    padding:45px;
+}
+
+.footer-section {
+    flex:1;
+}
+
+.footer-section h3 {
+    color:#80cbc4;
+    margin-bottom:20px;
+}
+
+.footer-section a {
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.footer-section a:hover {
+    color:#80cbc4;
+    transform:translateX(-5px);
+}
+
+.footer-section p {
+    margin-bottom:10px;
+}
+
+.footer-bottom {
+    background:#1b2529;
+    text-align:center;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,.1);
+}
+
+
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00695c, #00897b);
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,105,92,0.4);
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-top:hover {
+    transform: scale(1.15) translateY(-3px);
+    background: linear-gradient(135deg, #00897b, #26a69a);
+    box-shadow: 0 8px 30px rgba(0,105,92,0.6);
+}
+
+.scroll-top:active {
+    transform: scale(0.95);
+}
+
+.scroll-top svg {
+    width: 28px;
+    height: 28px;
+    stroke: white;
+}
+
+======================== */
+
+@keyframes fadeUp {
+    from {
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.card,
+.news-card,
+.service-box {
+    animation:fadeUp .8s ease;
+}
+
+
+@media(max-width:900px){
+
+    .header-content {
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .header-content h1 {
+        font-size:30px;
+    }
+
+    nav ul {
+        flex-direction:column;
+    }
+
+    nav a {
+        text-align:center;
+    }
+
+    .hero {
+        height:320px;
+    }
+
+    .hero h2 {
+        font-size:35px;
+    }
+
+    .hero-content {
+        padding:25px;
+    }
+
+    main {
+        padding:20px;
+    }
+
+    .cards {
+        flex-direction:column;
+    }
+
+    .news-container {
+        flex-direction:column;
+    }
+
+    .statistics {
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .gallery-container {
+        flex-direction:column;
+    }
+
+    .gallery-container img {
+        width:100%;
+    }
+
+    .service-container {
+        flex-direction:column;
+    }
+
+    .why-us {
+        padding:25px;
+    }
+
+    .footer-container {
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .scroll-top {
+        bottom: 20px;
+        left: 20px;
+        width: 45px;
+        height: 45px;
+    }
+
+    .scroll-top svg {
+        width: 22px;
+        height: 22px;
+    }
+
+}
